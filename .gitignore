@@ -1,0 +1,12 @@
+# Secrets
+.env
+*.key
+client_secret.json
+token.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated reports
+/tmp/fashion-brief-*.html
